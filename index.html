@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f5f1">
+  <meta name="description" content="Ryan Smith's portfolio: selected software projects and ways to connect.">
+  <title>Ryan Smith — Software &amp; Projects</title>
+  <style>
+    :root { color-scheme: light; --ink: #20231f; --muted: #686d66; --line: #dedfd8; --paper: #f6f5f1; --accent: #365c4c; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font: 16px/1.6 ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+    main { width: min(760px, calc(100% - 40px)); margin: 0 auto; padding: 72px 0 48px; }
+    .eyebrow { color: var(--accent); font-size: .76rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; }
+    h1 { margin: 14px 0 10px; font-size: clamp(2.8rem, 8vw, 5rem); line-height: .98; letter-spacing: -.065em; font-weight: 650; }
+    .intro { max-width: 580px; color: var(--muted); font-size: 1.12rem; }
+    .links { display: flex; gap: 20px; margin: 24px 0 64px; }
+    a { color: var(--accent); text-underline-offset: 4px; }
+    a:focus-visible { outline: 3px solid #9bb8a8; outline-offset: 3px; }
+    h2 { margin: 0 0 18px; font-size: 1.1rem; letter-spacing: -.02em; }
+    .project { padding: 22px 0; border-top: 1px solid var(--line); }
+    .project h3 { margin: 0 0 5px; font-size: 1.08rem; }
+    .project p, footer { color: var(--muted); }
+    .project p { margin: 0 0 12px; }
+    footer { margin-top: 72px; padding-top: 18px; border-top: 1px solid var(--line); font-size: .9rem; }
+    @media (max-width: 520px) { main { padding-top: 48px; } .links { margin-bottom: 48px; } }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div class="eyebrow">Portfolio · Texas</div>
+      <h1>Ryan Smith</h1>
+      <p class="intro">I build practical software for real-world workflows. This is a selection of projects I’m working on and sharing publicly.</p>
+      <nav class="links" aria-label="Professional links">
+        <a href="https://github.com/nothingbutinfrench">GitHub profile</a>
+      </nav>
+    </header>
+
+    <section aria-labelledby="projects">
+      <h2 id="projects">Selected project</h2>
+      <article class="project">
+        <h3>Polaris</h3>
+        <p>An operations app project. More details and code are available in the repository.</p>
+        <a href="https://github.com/nothingbutinfrench/polaris">View project on GitHub ↗</a>
+      </article>
+    </section>
+
+    <footer>Ryan Smith · <a href="https://github.com/nothingbutinfrench">GitHub</a></footer>
+  </main>
+</body>
+</html>
