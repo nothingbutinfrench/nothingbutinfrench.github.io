@@ -7,7 +7,7 @@
   <meta name="description" content="Ryan Smith — hockey operations, technology, and practical problem-solving.">
   <title>Ryan Smith — Hockey Operations &amp; Technology</title>
   <style>
-    :root { color-scheme: light; --ink: #252525; --muted: #666; --soft: #888; --line: #deddd9; --paper: #f8f7f5; --white: #fff; }
+    :root { color-scheme: light; --ink: #252525; --muted: #666; --soft: #858585; --line: #e4e2df; --paper: #f8f7f5; --white: #fff; }
     * { box-sizing: border-box; }
     html { scroll-behavior: smooth; }
     body { margin: 0; padding: 24px; background: var(--paper); color: var(--ink); font: 16px/1.6 ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
@@ -18,25 +18,29 @@
     .nav-links a { color: #555; text-decoration: none; }
     a { color: var(--ink); text-underline-offset: 4px; }
     a:focus-visible { outline: 3px solid #aaa; outline-offset: 4px; }
-    .hero { padding: 74px 0 42px; }
-    h1 { margin: 0 0 22px; font-size: clamp(2.8rem, 8vw, 4.25rem); line-height: 1.04; letter-spacing: -.065em; font-weight: 650; }
-    .subtitle { margin: 0 0 20px; color: #616161; font-size: 1.22rem; }
-    .intro { max-width: 900px; margin: 0 0 24px; font-size: 1.08rem; }
-    .social { display: flex; flex-wrap: wrap; gap: 22px; }
-    .social a { font-size: 1.05rem; font-weight: 550; }
-    .projects { border-top: 1px solid var(--line); padding-top: 40px; }
-    .section-label { margin: 0 0 4px; color: #777; font-size: .92rem; font-weight: 600; letter-spacing: .04em; }
-    .project { display: grid; grid-template-columns: 1fr auto; gap: 18px; align-items: start; padding: 25px 0 29px; border-bottom: 1px solid var(--line); }
-    .project h2 { margin: 0 0 5px; font-size: 1.23rem; font-weight: 560; letter-spacing: -.025em; }
-    .project p { margin: 0 0 5px; color: #666; font-size: 1.03rem; }
-    .status { color: var(--soft); }
-    footer { padding-top: 24px; color: #777; }
+    .hero { padding: 70px 0 40px; }
+    h1 { margin: 0 0 18px; font-size: clamp(2.8rem, 8vw, 4.25rem); line-height: 1.04; letter-spacing: -.065em; font-weight: 650; }
+    .subtitle { margin: 0 0 16px; color: #616161; font-size: 1.15rem; }
+    .intro { max-width: 780px; margin: 0 0 24px; font-size: 1.06rem; }
+    .socials { display: flex; flex-wrap: wrap; gap: 10px; }
+    .social-button { display: inline-flex; align-items: center; gap: 9px; padding: 9px 14px; border: 1px solid var(--line); border-radius: 999px; color: #444; background: #fff; font: inherit; font-size: .94rem; }
+    .social-icon { display: grid; width: 23px; height: 23px; place-items: center; border: 1px solid #c9c7c3; border-radius: 50%; color: #444; font-size: .68rem; font-weight: 700; }
+    .projects { border-top: 1px solid var(--line); padding-top: 34px; }
+    .section-label { margin: 0 0 4px; color: #777; font-size: .84rem; font-weight: 650; letter-spacing: .08em; }
+    .project-row { display: grid; grid-template-columns: 1fr auto; gap: 18px; align-items: start; padding: 21px 0 23px; border-bottom: 1px solid var(--line); text-decoration: none; }
+    .project-row h2 { margin: 0 0 4px; font-size: 1.16rem; font-weight: 580; letter-spacing: -.025em; }
+    .project-row p { margin: 0 0 4px; color: #666; font-size: 1rem; }
+    .status { color: var(--soft); font-size: .92rem; }
+    .project-arrow { color: #777; font-size: 1.1rem; }
+    .project-row:hover h2 { text-decoration: underline; text-underline-offset: 4px; }
+    footer { display: flex; align-items: center; justify-content: space-between; gap: 18px; padding-top: 24px; color: #777; font-size: .9rem; }
+    footer a { color: #555; }
     @media (max-width: 600px) {
       body { padding: 10px; }
       .frame { min-height: calc(100vh - 20px); padding: 22px 20px; border-radius: 20px; }
       .nav-links { gap: 15px; font-size: .95rem; }
-      .hero { padding: 58px 0 34px; }
-      .project { padding: 21px 0 24px; }
+      .hero { padding: 55px 0 32px; }
+      .project-row { padding: 18px 0 20px; }
     }
   </style>
 </head>
@@ -47,7 +51,7 @@
       <div class="nav-links">
         <a href="#about">About</a>
         <a href="#projects">Projects</a>
-        <a href="#contact">Contact</a>
+        <a href="contact.html">Contact</a>
       </div>
     </nav>
     <main id="top">
@@ -55,19 +59,29 @@
         <h1 id="name">Ryan Smith</h1>
         <p class="subtitle">Hockey Operations · Technology · Problem Solving</p>
         <p class="intro">I’m interested in how things work, how they can work better, and using technology-oriented problem-solving to build practical solutions—especially for hockey and rink operations.</p>
-        <div class="social" id="contact" aria-label="Professional links">
-          <a href="https://github.com/nothingbutinfrench">GitHub ↗</a>
+        <div class="socials" aria-label="Social and professional links to be added">
+          <span class="social-button"><span class="social-icon" aria-hidden="true">in</span>LinkedIn</span>
+          <span class="social-button"><span class="social-icon" aria-hidden="true">GH</span>GitHub</span>
+          <span class="social-button"><span class="social-icon" aria-hidden="true">CV</span>Résumé</span>
         </div>
       </section>
       <section class="projects" id="projects" aria-labelledby="projects-title">
         <h2 class="section-label" id="projects-title">SELECTED PROJECTS</h2>
-        <article class="project"><div><h2>IceDepth</h2><p>Digital ice-depth measurement and management.</p><div class="status">In development</div></div></article>
-        <article class="project"><div><h2>Autonomous Ice Measurement Robot</h2><p>Exploring low-cost robotics for ice rink operations.</p><div class="status">Research &amp; development</div></div></article>
-        <article class="project"><div><h2>Ice Plant Monitoring</h2><p>Exploring digital operational logging and monitoring.</p><div class="status">Concept</div></div></article>
-        <article class="project"><div><h2>GBAWireless</h2><p>An open-source software bridge for original Game Boy Advance wireless adapters.</p><div class="status">Open source project</div></div></article>
+        <a class="project-row" href="https://polaris.nprestonsmith.com/">
+          <div><h2>POLARIS</h2><p>Digital ice-depth measurement and management.</p><div class="status">Hockey technology</div></div><span class="project-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="project-row" href="https://rink.bot/">
+          <div><h2>Rink.bot</h2><p>An autonomous robotics platform for ice rink operations.</p><div class="status">Research &amp; development</div></div><span class="project-arrow" aria-hidden="true">↗</span>
+        </a>
+        <div class="project-row">
+          <div><h2>rink.app</h2><p>An all-in-one operations platform for ice rinks.</p><div class="status">Concept</div></div>
+        </div>
+        <article class="project-row">
+          <div><h2>GBAWireless</h2><p>An open-source software bridge for original Game Boy Advance wireless adapters.</p><div class="status">Open source project</div></div>
+        </article>
       </section>
     </main>
-    <footer>© 2026 Ryan Smith</footer>
+    <footer><span>© 2026 Ryan Smith</span><a href="contact.html">Contact</a></footer>
   </div>
 </body>
 </html>
