@@ -3,50 +3,71 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f6f5f1">
-  <meta name="description" content="Ryan Smith's portfolio: selected software projects and ways to connect.">
-  <title>Ryan Smith — Software &amp; Projects</title>
+  <meta name="theme-color" content="#f8f7f5">
+  <meta name="description" content="Ryan Smith — hockey operations, technology, and practical problem-solving.">
+  <title>Ryan Smith — Hockey Operations &amp; Technology</title>
   <style>
-    :root { color-scheme: light; --ink: #20231f; --muted: #686d66; --line: #dedfd8; --paper: #f6f5f1; --accent: #365c4c; }
+    :root { color-scheme: light; --ink: #252525; --muted: #666; --soft: #888; --line: #deddd9; --paper: #f8f7f5; --white: #fff; }
     * { box-sizing: border-box; }
-    body { margin: 0; background: var(--paper); color: var(--ink); font: 16px/1.6 ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
-    main { width: min(760px, calc(100% - 40px)); margin: 0 auto; padding: 72px 0 48px; }
-    .eyebrow { color: var(--accent); font-size: .76rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; }
-    h1 { margin: 14px 0 10px; font-size: clamp(2.8rem, 8vw, 5rem); line-height: .98; letter-spacing: -.065em; font-weight: 650; }
-    .intro { max-width: 580px; color: var(--muted); font-size: 1.12rem; }
-    .links { display: flex; gap: 20px; margin: 24px 0 64px; }
-    a { color: var(--accent); text-underline-offset: 4px; }
-    a:focus-visible { outline: 3px solid #9bb8a8; outline-offset: 3px; }
-    h2 { margin: 0 0 18px; font-size: 1.1rem; letter-spacing: -.02em; }
-    .project { padding: 22px 0; border-top: 1px solid var(--line); }
-    .project h3 { margin: 0 0 5px; font-size: 1.08rem; }
-    .project p, footer { color: var(--muted); }
-    .project p { margin: 0 0 12px; }
-    footer { margin-top: 72px; padding-top: 18px; border-top: 1px solid var(--line); font-size: .9rem; }
-    @media (max-width: 520px) { main { padding-top: 48px; } .links { margin-bottom: 48px; } }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; padding: 24px; background: var(--paper); color: var(--ink); font: 16px/1.6 ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+    .frame { width: min(1080px, 100%); min-height: calc(100vh - 48px); margin: 0 auto; padding: 30px 38px 22px; border: 1px solid #e7e5e1; border-radius: 26px; background: var(--white); }
+    .nav { display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+    .brand { color: var(--ink); font-weight: 700; text-decoration: none; letter-spacing: -.04em; }
+    .nav-links { display: flex; gap: 26px; }
+    .nav-links a { color: #555; text-decoration: none; }
+    a { color: var(--ink); text-underline-offset: 4px; }
+    a:focus-visible { outline: 3px solid #aaa; outline-offset: 4px; }
+    .hero { padding: 74px 0 42px; }
+    h1 { margin: 0 0 22px; font-size: clamp(2.8rem, 8vw, 4.25rem); line-height: 1.04; letter-spacing: -.065em; font-weight: 650; }
+    .subtitle { margin: 0 0 20px; color: #616161; font-size: 1.22rem; }
+    .intro { max-width: 900px; margin: 0 0 24px; font-size: 1.08rem; }
+    .social { display: flex; flex-wrap: wrap; gap: 22px; }
+    .social a { font-size: 1.05rem; font-weight: 550; }
+    .projects { border-top: 1px solid var(--line); padding-top: 40px; }
+    .section-label { margin: 0 0 4px; color: #777; font-size: .92rem; font-weight: 600; letter-spacing: .04em; }
+    .project { display: grid; grid-template-columns: 1fr auto; gap: 18px; align-items: start; padding: 25px 0 29px; border-bottom: 1px solid var(--line); }
+    .project h2 { margin: 0 0 5px; font-size: 1.23rem; font-weight: 560; letter-spacing: -.025em; }
+    .project p { margin: 0 0 5px; color: #666; font-size: 1.03rem; }
+    .status { color: var(--soft); }
+    footer { padding-top: 24px; color: #777; }
+    @media (max-width: 600px) {
+      body { padding: 10px; }
+      .frame { min-height: calc(100vh - 20px); padding: 22px 20px; border-radius: 20px; }
+      .nav-links { gap: 15px; font-size: .95rem; }
+      .hero { padding: 58px 0 34px; }
+      .project { padding: 21px 0 24px; }
+    }
   </style>
 </head>
 <body>
-  <main>
-    <header>
-      <div class="eyebrow">Portfolio · Texas</div>
-      <h1>Ryan Smith</h1>
-      <p class="intro">I build practical software for real-world workflows. This is a selection of projects I’m working on and sharing publicly.</p>
-      <nav class="links" aria-label="Professional links">
-        <a href="https://github.com/nothingbutinfrench">GitHub profile</a>
-      </nav>
-    </header>
-
-    <section aria-labelledby="projects">
-      <h2 id="projects">Selected project</h2>
-      <article class="project">
-        <h3>Polaris</h3>
-        <p>An operations app project. More details and code are available in the repository.</p>
-        <a href="https://github.com/nothingbutinfrench/polaris">View project on GitHub ↗</a>
-      </article>
-    </section>
-
-    <footer>Ryan Smith · <a href="https://github.com/nothingbutinfrench">GitHub</a></footer>
-  </main>
+  <div class="frame">
+    <nav class="nav" aria-label="Main navigation">
+      <a class="brand" href="#top" aria-label="Ryan Smith home">RS.</a>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+    <main id="top">
+      <section class="hero" id="about" aria-labelledby="name">
+        <h1 id="name">Ryan Smith</h1>
+        <p class="subtitle">Hockey Operations · Technology · Problem Solving</p>
+        <p class="intro">I’m interested in how things work, how they can work better, and using technology-oriented problem-solving to build practical solutions—especially for hockey and rink operations.</p>
+        <div class="social" id="contact" aria-label="Professional links">
+          <a href="https://github.com/nothingbutinfrench">GitHub ↗</a>
+        </div>
+      </section>
+      <section class="projects" id="projects" aria-labelledby="projects-title">
+        <h2 class="section-label" id="projects-title">SELECTED PROJECTS</h2>
+        <article class="project"><div><h2>IceDepth</h2><p>Digital ice-depth measurement and management.</p><div class="status">In development</div></div></article>
+        <article class="project"><div><h2>Autonomous Ice Measurement Robot</h2><p>Exploring low-cost robotics for ice rink operations.</p><div class="status">Research &amp; development</div></div></article>
+        <article class="project"><div><h2>Ice Plant Monitoring</h2><p>Exploring digital operational logging and monitoring.</p><div class="status">Concept</div></div></article>
+        <article class="project"><div><h2>GBAWireless</h2><p>An open-source software bridge for original Game Boy Advance wireless adapters.</p><div class="status">Open source project</div></div></article>
+      </section>
+    </main>
+    <footer>© 2026 Ryan Smith</footer>
+  </div>
 </body>
 </html>
