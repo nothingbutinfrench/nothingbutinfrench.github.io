@@ -7,24 +7,25 @@
   <meta name="description" content="Ryan Smith — hockey operations, technology, and practical problem-solving.">
   <title>Ryan Smith — Hockey Operations &amp; Technology</title>
   <style>
-    :root { color-scheme: light; --ink: #29272c; --muted: #6d6972; --soft: #817c87; --line: #e8e5eb; --paper: #faf9fb; --white: #fff; --accent: #79659b; --accent-wash: #f7f4fa; }
+    :root { color-scheme: light dark; --ink: #29272c; --muted: #6d6972; --soft: #817c87; --line: #e5dfeb; --paper: #faf9fb; --white: #fff; --accent: #70548f; --accent-wash: #f3eef8; }
+    @media (prefers-color-scheme: dark) { :root { --ink: #eeeaf3; --muted: #c3bdca; --soft: #a79eaf; --line: #393342; --paper: #17151b; --white: #211e27; --accent: #c1a6e2; --accent-wash: #30273a; } .social-button { color: var(--ink); background: var(--white); } .social-icon { border-color: #554668; } .frame { border-color: #393342; } a:focus-visible { outline-color: #c1a6e2; } }
     * { box-sizing: border-box; }
     html { scroll-behavior: smooth; }
     body { margin: 0; padding: 24px; background: var(--paper); color: var(--ink); font: 16px/1.6 ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
-    .frame { width: min(1080px, 100%); min-height: calc(100vh - 48px); margin: 0 auto; padding: 30px 38px 22px; border: 1px solid #ece9ef; border-radius: 26px; background: var(--white); }
+    .frame { width: min(1080px, 100%); min-height: calc(100vh - 48px); margin: 0 auto; padding: 30px 38px 22px; border: 1px solid #e8e2ed; border-radius: 26px; background: var(--white); }
     .nav { display: flex; align-items: center; justify-content: space-between; gap: 24px; }
     .brand { color: var(--ink); font-weight: 700; text-decoration: none; letter-spacing: -.04em; }
     .nav-links { display: flex; gap: 26px; }
     .nav-links a { color: var(--muted); text-decoration: none; }
     a { color: var(--ink); text-underline-offset: 4px; }
-    a:focus-visible { outline: 3px solid #c5b4dc; outline-offset: 4px; }
+    a:focus-visible { outline: 3px solid #b69bd4; outline-offset: 4px; }
     .hero { padding: 70px 0 40px; }
     h1 { margin: 0 0 18px; font-size: clamp(2.8rem, 8vw, 4.25rem); line-height: 1.04; letter-spacing: -.065em; font-weight: 650; }
     .subtitle { margin: 0 0 16px; color: var(--muted); font-size: 1.15rem; }
     .intro { max-width: 780px; margin: 0 0 24px; font-size: 1.06rem; }
     .socials { display: flex; flex-wrap: wrap; gap: 10px; }
     .social-button { display: inline-flex; align-items: center; gap: 9px; padding: 9px 14px; border: 1px solid var(--line); border-radius: 999px; color: #514c56; background: #fff; font: inherit; font-size: .94rem; }
-    .social-icon { display: grid; width: 23px; height: 23px; place-items: center; border: 1px solid #dfd7e8; border-radius: 50%; color: var(--accent); font-size: .68rem; font-weight: 700; }
+    .social-icon { display: grid; width: 23px; height: 23px; place-items: center; border: 1px solid #d4c7e2; border-radius: 50%; color: var(--accent); font-size: .68rem; font-weight: 700; }
     .projects { border-top: 1px solid var(--line); padding-top: 34px; }
     .section-label { margin: 0 0 4px; color: var(--accent); font-size: .84rem; font-weight: 650; letter-spacing: .08em; }
     .project-row { display: grid; grid-template-columns: 1fr auto; gap: 18px; align-items: start; padding: 21px 0 23px; border-bottom: 1px solid var(--line); text-decoration: none; }
