@@ -31,7 +31,7 @@ The custom event omits destination query strings and arbitrary fragments, record
 
 ## Validation and limitations
 - Node.js syntax check passed; a simulated test passed ten cases: outbound, internal anchor, email, download, middle click, opt-out, existing custom event, unsupported protocol, right click, synthetic click. URL redaction was verified.
-- Repository commit confirmed. GitHub Pages deployment and dashboard event receipt must be verified after the commit deploys.
+- Repository commit confirmed. Live homepage loaded both deferred scripts after GitHub Pages deployment. Clicked Projects at 6:11 AM CST; Umami Realtime displayed portfolio-link-click on ryanprestonsmith.com at 6:11:13 AM on December 17, 2026. No console warnings or errors were returned during this homepage test. This was a deliberate test event, not organic visitor activity. Contact page instrumentation was verified in the GitHub source, but a separate live contact-page event was not tested.
 - Ad blockers, disabled JavaScript, network loss, clicks before tracker load, and context-menu navigation can prevent recording. Clicks do not prove destination arrival, download completion, an email being sent, or visitor identity.
 - The résumé and some contact-page social items are non-link spans right now; they are not recorded until they become actual links. No notification integration was configured.
 
